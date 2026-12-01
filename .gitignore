@@ -6,3 +6,4 @@ npm/bin/flareperf
 npm/bin/flareperf.exe
 npm/*.tgz
 dist/
+target/
